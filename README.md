@@ -4,10 +4,10 @@ This is an RL project developed using the **Gemini CLI** and the **ViZDoom** pla
 
 This project is a testament to the fact that **AI-driven CLIs are the future**. It's not just about the tool itself; it's a shift in how we work. We are entering a phase where: **"AI won't replace your job, but someone who knows how to use AI will."**
 
-## 🚀 Project Overview
+## Project Overview
 We use **ViZDoom**, an AI research platform based on the Doom engine, combined with **Stable Baselines3** (PPO algorithm) to train neural networks that can outperform humans in specific tasks.
 
-### 🤖 The RL Scripts
+### The RL Scripts
 | Script | Scenario | Difficulty | Goal |
 | :--- | :--- | :--- | :--- |
 | `test_vizdoom.py` | Basic | Random | A "Hello World" bot that performs random actions. |
@@ -19,7 +19,7 @@ We use **ViZDoom**, an AI research platform based on the Doom engine, combined w
 
 ---
 
-## 🛠️ Setup & Installation
+## Setup & Installation
 The project is configured to run on Windows using a virtual environment (`myenv`).
 
 ### Dependencies
@@ -30,7 +30,7 @@ The project is configured to run on Windows using a virtual environment (`myenv`
 
 ---
 
-## 🎮 How to Run
+## How to Run
 To run any of the models, use the following command structure from your terminal:
 
 ```powershell
@@ -49,7 +49,7 @@ To run any of the models, use the following command structure from your terminal
 
 ---
 
-## 🧠 Technical Details
+## Technical Details
 - **Algorithm:** Proximal Policy Optimization (PPO) with a Convolutional Neural Network (CNN).
 - **Observation Space:** 64x64 Grayscale images (to speed up training).
 - **Action Space:** Discrete (e.g., Shoot, Turn Left, Turn Right, Move Forward).
@@ -57,8 +57,6 @@ To run any of the models, use the following command structure from your terminal
 
 ---
 
-### 📝 Notes
+### Notes
 - Training a model for **Deathmatch** or **Health Gathering** usually requires at least 100,000+ steps to become "pro." The current scripts are set for quick demonstrations.
 - The model for the Basic level is saved as `vizdoom_ppo_basic.zip`.
-
-**Happy Training! 🔫👹**
